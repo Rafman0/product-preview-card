@@ -1,0 +1,19 @@
+@use '../util' as *
+
+
+@media screen and ( min-width: 56.25em)
+    .grid
+        grid-template-columns: repeat(2, 1fr)
+        grid-template-rows: auto
+        height: rem(420)
+
+        +query(xlarge)
+        height: rem(450)
+        
+        &--texts
+            background-color: $white
+            border-radius: rem(7)
+            width: rem(240)
+            padding: rem(40)
+
+    

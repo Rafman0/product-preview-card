@@ -1,0 +1,15 @@
+@use '../util' as *
+
+
+.grid--pic
+    img
+        width: rem(300)
+        height: rem(300)
+        border-radius: 0.5rem 0.5rem 0 0
+        +query(large)
+            border-radius: 0.5rem 0 0 0.5rem
+            height: rem(452)
+
+        +query(xlarge)
+            height: rem(460)
+            

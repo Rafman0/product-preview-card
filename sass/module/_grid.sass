@@ -1,0 +1,27 @@
+@use '../util' as *
+
+
+.grid
+    display: grid
+    grid-template-columns: 1fr
+    grid-template-rows: auto auto
+    width: rem(300)
+    height: rem(610)
+    background-color: $white
+    margin: rem(70) auto
+    border-radius: 0.5rem
+
+
+    &--texts
+        padding: rem(20)
+        .top-margin
+            margin-top: rem(10)
+        .price
+            display: flex
+            flex-direction: row
+            align-items: center
+            h3
+                color: $green-500
+            &--right
+                margin: rem(10) 0 0  rem(10)
+                text-decoration: line-through

@@ -1,0 +1,28 @@
+@use 'queries' as *
+@use 'functions' as *
+@use 'variables' as *
+
+    
+h1, h2, h3
+    font-weight: 700
+    font-family: $frau
+    font-weight: $weight7
+    color: $black
+    margin-top: rem(10)
+
+h2
+    font-size: clamp(rem(26), rem(1) + 2vw, rem(28))
+
+h3
+    font-size:  clamp(rem(24), rem(1) + 2vw, rem(25))
+
+p
+    font-size: rem(14)
+    font-family: $mont
+    font-weight: $weight5
+    color: $grey
+
+    +query(medium)
+        font-size: rem(17)
+
+    
